@@ -1,0 +1,66 @@
+[
+  {
+    "lab": "Lab 1: KNN",
+    "task": "classification",
+    "model": "sklearn Baseline",
+    "accuracy": 0.6998616874135546,
+    "f1_macro": 0.7007706212471592,
+    "f1_weighted": 0.6995471926654591
+  },
+  {
+    "lab": "Lab 1: KNN",
+    "task": "classification",
+    "model": "Custom Baseline",
+    "accuracy": 0.6998616874135546,
+    "f1_macro": 0.7007706212471592,
+    "f1_weighted": 0.6995471926654591
+  },
+  {
+    "lab": "Lab 1: KNN",
+    "task": "classification",
+    "model": "sklearn Improved",
+    "accuracy": 0.8284923928077456,
+    "f1_macro": 0.8426907703913687,
+    "f1_weighted": 0.8272380672179792
+  },
+  {
+    "lab": "Lab 1: KNN",
+    "task": "classification",
+    "model": "Custom Improved",
+    "accuracy": 0.8284923928077456,
+    "f1_macro": 0.8426907703913687,
+    "f1_weighted": 0.8272380672179792
+  },
+  {
+    "lab": "Lab 1: KNN",
+    "task": "regression",
+    "model": "sklearn Baseline",
+    "mae": 17.678182425659873,
+    "rmse": 22.21130428608086,
+    "r2": -0.21020345691673303
+  },
+  {
+    "lab": "Lab 1: KNN",
+    "task": "regression",
+    "model": "Custom Baseline",
+    "mae": 17.691947878382894,
+    "rmse": 22.228276540972715,
+    "r2": -0.2120536615526296
+  },
+  {
+    "lab": "Lab 1: KNN",
+    "task": "regression",
+    "model": "sklearn Improved",
+    "mae": 15.559378483315609,
+    "rmse": 19.85866454083652,
+    "r2": 0.03259050690127763
+  },
+  {
+    "lab": "Lab 1: KNN",
+    "task": "regression",
+    "model": "Custom Improved",
+    "mae": 15.55926159223634,
+    "rmse": 19.8589204279161,
+    "r2": 0.032565575800365454
+  }
+]

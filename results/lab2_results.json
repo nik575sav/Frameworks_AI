@@ -1,0 +1,66 @@
+[
+  {
+    "lab": "Lab 2: Linear Models",
+    "task": "classification",
+    "model": "sklearn Baseline",
+    "accuracy": 0.8284923928077456,
+    "f1_macro": 0.8462181707338545,
+    "f1_weighted": 0.8277150494902855
+  },
+  {
+    "lab": "Lab 2: Linear Models",
+    "task": "classification",
+    "model": "Custom Baseline",
+    "accuracy": 0.8284923928077456,
+    "f1_macro": 0.8462181707338545,
+    "f1_weighted": 0.8277150494902855
+  },
+  {
+    "lab": "Lab 2: Linear Models",
+    "task": "classification",
+    "model": "sklearn Improved",
+    "accuracy": 0.8326417704011065,
+    "f1_macro": 0.8523328718136635,
+    "f1_weighted": 0.8319192068007266
+  },
+  {
+    "lab": "Lab 2: Linear Models",
+    "task": "classification",
+    "model": "Custom Improved",
+    "accuracy": 0.8326417704011065,
+    "f1_macro": 0.8523328718136635,
+    "f1_weighted": 0.8319192068007266
+  },
+  {
+    "lab": "Lab 2: Linear Models",
+    "task": "regression",
+    "model": "sklearn Baseline",
+    "mae": 15.890746568883834,
+    "rmse": 20.039165412579592,
+    "r2": 0.014924481757226049
+  },
+  {
+    "lab": "Lab 2: Linear Models",
+    "task": "regression",
+    "model": "Custom Baseline",
+    "mae": 15.890746568883834,
+    "rmse": 20.039165412579592,
+    "r2": 0.014924481757226049
+  },
+  {
+    "lab": "Lab 2: Linear Models",
+    "task": "regression",
+    "model": "sklearn Improved",
+    "mae": 15.739411514557696,
+    "rmse": 19.927711680674967,
+    "r2": 0.025851586231596557
+  },
+  {
+    "lab": "Lab 2: Linear Models",
+    "task": "regression",
+    "model": "Custom Improved",
+    "mae": 15.739411514557696,
+    "rmse": 19.927711680674967,
+    "r2": 0.025851586231596557
+  }
+]
